@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+app/build/
+app/.cxx/
+local.properties
+dist/
+signing/
+*.apk
+*.keystore
+*.jks
+__pycache__/

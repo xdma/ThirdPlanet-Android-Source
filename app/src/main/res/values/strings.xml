@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Third Planet</string>
+    <string name="channel">Playing in the background</string>
+    <string name="playing">Playing. Tap to open.</string>
+    <string name="stop">Stop</string>
+</resources>

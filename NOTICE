@@ -1,0 +1,75 @@
+Third Planet for Android 1.0.3
+An Android port of Third Planet, which is NACHTFAHRT, the FM-1 firmware by Cranky Man, for Akai MPC.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
+License, version 3 only (GPL-3.0-only). It comes WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+THE SOURCE
+
+The complete source of exactly this version, with what is needed to build it, is free of charge at
+  https://github.com/xdma/ThirdPlanet-Android-Source/releases/tag/v1.0.3
+docs/BUILDING.md there says how. Whoever passes this app on must pass the source on too, on the same terms.
+
+AUTHORS AND ORIGINS
+
+NACHTFAHRT, by Cranky Man (FartyPants): the concept, the pieces, the engine and the app. GPL-3.0-only.
+  https://github.com/FartyPants/fm1-nachtfahrt  at f2de0d6f884d02ef29be58c010056224ef5dd98d
+  It is a fork of DUB-1, by sbegueria (https://github.com/sbegueria/fm1-dub), a fork of AMB-1 by Charles Vestal
+  (https://github.com/charlesvestal/fm1-amb), on Felucca, Copyright (C) 2026 Leo Kuroshita (@kurogedelic), Hügelton
+  Instruments (https://github.com/hugelton/Felucca), through X0X and FoMni by Charles Vestal. GPL-3.0-only.
+Third Planet for MPC 1.1.0, by Dima Shostak (xdma). GPL-3.0-only.
+  https://github.com/xdma/third-planet  at f9177902123f6da9b57a69c72a71e7c5b350bc29
+Third Planet for Android, by Dima Shostak (xdma), 2026: the host, sound, MIDI, USB and the touch screen. GPL-3.0-only.
+  Its USB driver and parts of its sound and MIDI code are adapted from Stuk-8, by the same author.
+
+CHANGES TO THE ENGINE
+
+Third Planet has changed NACHTFAHRT's files in December 2026: three changes so that they compile as C++, a level for each
+layer, a read past the end of a buffer put right, and the data of a theme that nothing plays left out. docs/PROVENANCE.md and
+native/third-planet/docs/VENDOR.md in the source list each one.
+
+INSIDE THE ENGINE
+
+Choir and Shimmer: after Felucca. Copyright (C) 2026 Leo Kuroshita (@kurogedelic), Hügelton Instruments. GPL-3.0-only.
+Wind, Surf and Drops: after NOISE in Skiff (https://github.com/illuminus5/skiff). Copyright (C) 2026 Leo Kuroshita
+  (@kurogedelic), Hügelton Instruments; Copyright (C) 2026 illuminus5 (Skiff's changes). GPL-3.0-only.
+Cloud (Freeze): after the design of CLOUD in JIANT (https://github.com/juanjiant-bit/JIANT). Copyright (C) 2026 Juan
+  Ignacio Antonucci (Juan Jiant). GPL-3.0-only.
+FM recipes: from fm1_open (https://github.com/m-vave/fm1_open). Copyright (c) 2026 珠海笙科智能科技有限公司 (M-VAVE).
+  GPL-3.0-only, taken without fm1_open's linking exception.
+FM envelopes: after MSFA. Copyright 2012, 2013 Google Inc.; 2016-2025 Pascal Gauthier; modified for FM1 by M-VAVE, 2026.
+  Apache License 2.0; written again in floating point.
+Pluck: after DaisySP's String. Copyright (c) 2020 Electrosmith, Corp, Emilie Gillet; 2026 M-VAVE. MIT.
+Stereo Rain and Piano, the SEA codec: Copyright (c) 2025 Dani Biro; modifications Copyright (c) 2026 M-VAVE. MIT.
+Piano samples: the Kawai grand of the Virtual Community Sample Library, Versilian Studios. CC0.
+Rain recording: Cranky Man's own, published by him as a part of NACHTFAHRT, which is GPL-3.0-only as a whole.
+The plate reverb follows Jon Dattorro's "Effect Design, Part 1" (JAES, 1997), by way of FoMni.
+
+LIBRARIES AND FONT
+
+Oboe 1.11.2: Copyright 2015-2025 The Android Open Source Project. Apache License 2.0.
+libc++: Copyright (c) 2009-2025 the contributors to the LLVM project. Apache License 2.0 with LLVM Exceptions.
+Kotlin standard library: Copyright 2010-2025 JetBrains s.r.o. and Kotlin Programming Language contributors. Apache License 2.0.
+Barlow Semi Condensed: Copyright 2017 The Barlow Project Authors. SIL Open Font License 1.1.
+
+THE MIT LICENCE (Pluck; the SEA codec)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+NAMES
+
+This app is not affiliated with, endorsed by or supported by Cranky Man, M-VAVE, Hügelton Instruments, inMusic or Akai
+Professional, nor by any musician, or any maker of the instruments, whose names the pieces and voices recall. "M-VAVE",
+"FM-1", "Felucca", "Hügelton Instruments", "MPC", "Akai Professional" and the instruments' names belong to their owners.
