@@ -16,12 +16,11 @@ Free software, GPL-3.0-only. No ads, no purchases, no internet access.
 
 ## Installing
 
-The file is `ThirdPlanet-Android-1.0.3.apk` on the
-[release page](https://github.com/xdma/ThirdPlanet-Android-Source/releases/tag/v1.0.3) (Android 8 and newer, 64-bit), with its
-SHA-256 beside it. It is made from the same App Bundle that goes to Google Play.
+The [v1.0.3 release page](https://github.com/xdma/ThirdPlanet-Android-Source/releases/tag/v1.0.3) contains the complete
+corresponding source, dependency source archives and SHA-256 checksums. It does not provide a signed APK.
 
-1. Copy the APK to the phone and open it. Android asks you to allow installing from that source.
-2. Or from a computer, with USB debugging on: `adb install ThirdPlanet-Android-1.0.3.apk`
+The Android app is intended for Google Play; a store link will be added here once the listing is publicly available.
+To build and install it yourself now, follow [docs/BUILDING.md](docs/BUILDING.md), using your own signing key.
 
 The app has no permission for the microphone, for files or for the network. Notifications are only for the Stop button while
 the instrument plays in the background.
@@ -46,7 +45,11 @@ The author's signing key is not in the repository. Sign a build of your own with
 
 ## What has been checked
 
-All of it on emulators, never on a real phone. 27 December 2026, Android 17 (API 37, x86_64, 16 KB pages).
+The emulator checks below were run on 27 December 2026, on Android 17 (API 37, x86_64, 16 KB pages).
+The exact 1.0.3 APK was also tested on a physical Google Pixel 7: clean installation and launch, current session export
+and import, playback continuing after returning to Android Home, and stopping the foreground playback service.
+This is a physical smoke test, not a measurement of audio latency or MIDI timing; physical USB and MIDI hardware
+were not tested.
 
 | What | How | Result |
 |---|---|---|
@@ -57,8 +60,7 @@ All of it on emulators, never on a real phone. 27 December 2026, Android 17 (API
 
 Following an outside MIDI clock is not steady on this emulator while the computer is busy: the part `midi` failed in two of four
 runs, the notes 13 ms from the leader's grid at 133 BPM in place of the usual 3, and once the app's own clock stood still for 50 ms. Run in
-turn under the same load, 1.0.2 and 1.0.3 were alike (3 ms on average, single notes of 1.0.2 up to 59 ms late). A real phone has
-to show how steady it is.
+turn under the same load, 1.0.2 and 1.0.3 were alike (3 ms on average, single notes of 1.0.2 up to 59 ms late). Physical MIDI clock timing remains unmeasured.
 
 The version before this one (1.0.2, not published) differs from 1.0.3 in the engine only by the data that nothing used
 ([docs/PROVENANCE.md](docs/PROVENANCE.md), patch 6), and in the app only by its texts, its number and the source's address. It
@@ -69,7 +71,7 @@ did not scroll to its button, and one swipe on a control that answered 20 of 20 
 Version 1.0.0 of 24 December 2026 also covered what was not repeated: Android 8 (API 26), and the host and USB tests under ASan
 and UBSan.
 
-## What cannot be confirmed without a phone and an FM-1
+## What remains unverified on physical hardware
 
 - Delay, clicks and heat on a real phone: an emulator's sound and screen are software.
 - Work with an FM-1 itself: MIDI over USB both ways, port names, clock with it.
