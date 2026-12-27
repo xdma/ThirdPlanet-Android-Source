@@ -19,7 +19,7 @@ Free software, GPL-3.0-only. No ads, no purchases, no internet access.
 The [v1.0.3 release page](https://github.com/xdma/ThirdPlanet-Android-Source/releases/tag/v1.0.3) contains the complete
 corresponding source, dependency source archives and SHA-256 checksums. It does not provide a signed APK.
 
-The Android app is intended for Google Play; a store link will be added here once the listing is publicly available.
+[Get Third Planet on Google Play](https://play.google.com/store/apps/details?id=app.thirdplanet).
 To build and install it yourself now, follow [docs/BUILDING.md](docs/BUILDING.md), using your own signing key.
 
 The app has no permission for the microphone, for files or for the network. Notifications are only for the Stop button while
